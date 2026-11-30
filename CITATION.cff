@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below, together with the article and the benchmark of D'Ambrosio et al. (2023)."
+title: "CoPTS-KPFS: instances, solutions, run records and verifier"
+type: dataset
+authors:
+  - family-names: "García"
+    given-names: "José"
+    orcid: "https://orcid.org/0000-0003-3126-8352"
+    affiliation: "Pontificia Universidad Católica de Valparaíso"
+  - family-names: "Rojas-Valdivia"
+    given-names: "Luis"
+    orcid: "https://orcid.org/0009-0005-8935-7595"
+    affiliation: "Pontificia Universidad Católica de Valparaíso"
+version: "3.0.0"
+date-released: "2026-11-30"
+license: CC-BY-4.0
+url: "https://github.com/rubincus/kpfs-copts-gpu-results"
+abstract: >-
+  Data of the article "Planning bridge works and cluster maintenance under overlapping disruption limits: a GPU tabu search with exact swap evaluation": the new instances (KPFS-L with n = 2000, bridge rehabilitation programs built
+  from the 2025 National Bridge Inventory and maintenance windows of a computing cluster built from the Alibaba
+  cluster trace v2018, with and without split applications), the best solution found for each of the 600 benchmark
+  instances and the 60 KPFS-L instances, the records of every run of the computational study, the reports of the
+  analyses, every results table and the data of every figure of the article and of its Supplementary material, and
+  a solution verifier.
+keywords:
+  - knapsack problem with forfeit sets
+  - tabu search
+  - GPU computing
+  - bridge management
+  - cluster maintenance
+  - benchmark instances

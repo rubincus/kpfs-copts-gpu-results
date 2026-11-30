@@ -1,0 +1,5 @@
+group        pairs  search speedup  e2e lower bound  median t_gpu+prep  median t_cpu  pairs gpu e2e slower/faster
+3-C-1000        50            8.22             4.64               1.61          6.96  1/49
+4-C-700         50            7.85             3.15               1.14          6.16  8/42
+4-FC-1000       50            8.71             4.06               1.43          5.17  1/49
+L4-FC-2000      50           12.34             2.78               1.98          5.01  1/49
